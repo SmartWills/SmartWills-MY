@@ -6,7 +6,6 @@
   const serviceButtons = Array.from(document.querySelectorAll("[data-service]"));
   const servicePanels = Array.from(document.querySelectorAll("[data-service-panel]"));
   const nationalityButtons = Array.from(document.querySelectorAll("[data-nationality]"));
-  const planBrochures = document.querySelectorAll("[data-plan-brochure]");
   const rewriteOffer = document.querySelector("#will-rewriting-special");
 
   const planData = {
@@ -96,9 +95,6 @@
     const data = planData[nationality];
     if (!data) return;
     if (rewriteOffer) rewriteOffer.hidden = data.package;
-    planBrochures.forEach((brochure) => {
-      brochure.hidden = brochure.dataset.planBrochure !== nationality;
-    });
     nationalityButtons.forEach((button) => {
       const selected = button.dataset.nationality === nationality;
       button.classList.toggle("is-active", selected);

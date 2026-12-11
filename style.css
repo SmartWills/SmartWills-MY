@@ -39,14 +39,14 @@ button {
   border: 0;
 }
 
-main>section,
+main > section,
 .site-footer {
   opacity: 0;
   transform: translateY(28px);
   transition: opacity 520ms ease, transform 520ms ease;
 }
 
-main>section.is-visible,
+main > section.is-visible,
 .site-footer.is-visible {
   opacity: 1;
   transform: translateY(0);
@@ -86,8 +86,7 @@ button:not(:disabled):active,
 }
 
 @media (prefers-reduced-motion: reduce) {
-
-  main>section,
+  main > section,
   .site-footer,
   button,
   .site-header__login,
@@ -104,7 +103,7 @@ button:not(:disabled):active,
     animation: none;
   }
 
-  main>section,
+  main > section,
   .site-footer {
     opacity: 1;
     transform: none;
@@ -290,7 +289,7 @@ button:not(:disabled):active,
   padding: 18px 20px;
 }
 
-.site-header__nav-menu-group+.site-header__nav-menu-group {
+.site-header__nav-menu-group + .site-header__nav-menu-group {
   border-top: 1px solid #dde4ee;
 }
 
@@ -391,7 +390,7 @@ button:not(:disabled):active,
   cursor: pointer;
 }
 
-.site-header__language>.site-header__language-toggle {
+.site-header__language > .site-header__language-toggle {
   font-size: 16px;
 }
 
@@ -516,7 +515,7 @@ button:not(:disabled):active,
   padding: 24px;
 }
 
-.site-header__country-group+.site-header__country-group {
+.site-header__country-group + .site-header__country-group {
   border-top: 1px solid #dde4ee;
 }
 
@@ -599,7 +598,7 @@ button:not(:disabled):active,
   z-index: 110;
 }
 
-.site-header__mobile-menu>summary {
+.site-header__mobile-menu > summary {
   display: grid;
   place-items: center;
   width: 34px;
@@ -610,11 +609,11 @@ button:not(:disabled):active,
   list-style: none;
 }
 
-.site-header__mobile-menu>summary::-webkit-details-marker {
+.site-header__mobile-menu > summary::-webkit-details-marker {
   display: none;
 }
 
-.site-header__mobile-menu>summary>img {
+.site-header__mobile-menu > summary > img {
   display: block;
   width: 26px;
   height: 26px;
@@ -749,7 +748,7 @@ button:not(:disabled):active,
 }
 
 /* The first screen is ready to paint without waiting for a reveal observer. */
-main>.hero-starter {
+main > .hero-starter {
   opacity: 1;
   transform: none;
 }
@@ -1265,7 +1264,8 @@ main>.hero-starter {
   align-items: center;
   min-height: 196px;
   background:
-    #a62025 url("/Asset/optimized/metric-bg-1920-v1.webp") center / cover no-repeat;
+    #a62025
+    url("/Asset/optimized/metric-bg-1920-v1.webp") center / cover no-repeat;
 }
 
 .metrics-section__inner {
@@ -1492,7 +1492,7 @@ main>.hero-starter {
   line-height: 1.42;
 }
 
-.will-intro p+p {
+.will-intro p + p {
   margin-top: 22px;
 }
 
@@ -1891,7 +1891,7 @@ main>.hero-starter {
   line-height: 1.48;
 }
 
-.faq-item__answer p+p {
+.faq-item__answer p + p {
   margin-top: 12px;
 }
 
@@ -2419,7 +2419,7 @@ body.policy-drawer-open {
   line-height: 1.38;
 }
 
-.blog-article__content p+p {
+.blog-article__content p + p {
   margin-top: 24px;
 }
 
@@ -2462,7 +2462,7 @@ body.policy-drawer-open {
   line-height: inherit;
 }
 
-.blog-article__table p+p {
+.blog-article__table p + p {
   margin-top: 10px;
 }
 
@@ -2967,7 +2967,7 @@ body.partnership-drawer-open {
   background: #f4f4f4;
 }
 
-.partnership-reseller-programs>h3 {
+.partnership-reseller-programs > h3 {
   margin: 0;
   color: var(--brand-red);
   font-size: 42px;
@@ -3089,7 +3089,7 @@ body.partnership-drawer-open {
 }
 
 .partnership-detail__heading h2,
-.partnership-detail__section>h2 {
+.partnership-detail__section > h2 {
   margin: 0;
   color: var(--brand-red);
   font-size: 42px;
@@ -3099,7 +3099,7 @@ body.partnership-drawer-open {
 }
 
 .partnership-detail__heading p,
-.partnership-detail__section>p,
+.partnership-detail__section > p,
 .partnership-detail article p {
   margin: 14px 0 0;
   color: #000000;
@@ -3184,7 +3184,7 @@ body.partnership-drawer-open {
   border-top: 1px solid #d7dbe1;
 }
 
-.partnership-detail__section>p {
+.partnership-detail__section > p {
   max-width: 1240px;
 }
 
@@ -3395,7 +3395,7 @@ body.partnership-drawer-open {
   align-items: flex-start;
 }
 
-.partnership-cspm__course-grid article>span {
+.partnership-cspm__course-grid article > span {
   display: grid;
   flex: 0 0 auto;
   place-items: center;
@@ -3584,23 +3584,23 @@ body.partnership-drawer-open {
   object-fit: cover;
 }
 
-.about-who__track>.about-who__slide:nth-child(5n + 1) {
+.about-who__track > .about-who__slide:nth-child(5n + 1) {
   transform: translateY(42px) rotate(1.4deg);
 }
 
-.about-who__track>.about-who__slide:nth-child(5n + 2) {
+.about-who__track > .about-who__slide:nth-child(5n + 2) {
   transform: translateY(18px) rotate(0.7deg);
 }
 
-.about-who__track>.about-who__slide:nth-child(5n + 3) {
+.about-who__track > .about-who__slide:nth-child(5n + 3) {
   transform: translateY(0);
 }
 
-.about-who__track>.about-who__slide:nth-child(5n + 4) {
+.about-who__track > .about-who__slide:nth-child(5n + 4) {
   transform: translateY(18px) rotate(-0.7deg);
 }
 
-.about-who__track>.about-who__slide:nth-child(5n + 5) {
+.about-who__track > .about-who__slide:nth-child(5n + 5) {
   transform: translateY(42px) rotate(-1.4deg);
 }
 
@@ -3935,7 +3935,8 @@ body.partnership-drawer-open {
   width: 34px;
   height: 34px;
   object-fit: contain;
-  filter: brightness(0) saturate(100%) invert(17%) sepia(69%) saturate(2349%) hue-rotate(341deg) brightness(95%) contrast(95%);
+  filter: brightness(0) saturate(100%) invert(17%) sepia(69%) saturate(2349%)
+    hue-rotate(341deg) brightness(95%) contrast(95%);
 }
 
 .contact-info-card h2 {
@@ -4006,7 +4007,7 @@ body.partnership-drawer-open {
   line-height: 1.12;
 }
 
-.contact-form-panel__content>p {
+.contact-form-panel__content > p {
   max-width: 560px;
   margin: 22px 0 36px;
   color: #777c88;
@@ -4441,9 +4442,9 @@ body.partnership-drawer-open {
   }
 
   .site-header__nav,
-  .site-header__actions>.site-header__country,
-  .site-header__actions>.site-header__language,
-  .site-header__actions>.site-header__login {
+  .site-header__actions > .site-header__country,
+  .site-header__actions > .site-header__language,
+  .site-header__actions > .site-header__login {
     display: none;
   }
 
@@ -5353,8 +5354,8 @@ body.partnership-drawer-open {
     gap: 10px;
   }
 
-  .site-header__actions>.site-header__country,
-  .site-header__actions>.site-header__language {
+  .site-header__actions > .site-header__country,
+  .site-header__actions > .site-header__language {
     display: none;
   }
 
@@ -5366,7 +5367,7 @@ body.partnership-drawer-open {
     font-weight: 700;
   }
 
-  .site-header__mobile-menu>summary {
+  .site-header__mobile-menu > summary {
     width: 32px;
     height: 32px;
   }
@@ -5628,7 +5629,7 @@ body.partnership-drawer-open {
     line-height: 1.55;
   }
 
-  .will-intro p+p {
+  .will-intro p + p {
     margin-top: 18px;
   }
 
@@ -5833,7 +5834,7 @@ body.partnership-drawer-open {
     text-align: center;
   }
 
-  .faq-section__cta>div:first-child {
+  .faq-section__cta > div:first-child {
     width: 100%;
     text-align: center;
   }
@@ -5867,7 +5868,7 @@ body.partnership-drawer-open {
     text-align: center;
   }
 
-  .resources-page .faq-section__cta>div:first-child,
+  .resources-page .faq-section__cta > div:first-child,
   .resources-page .faq-section__cta-actions {
     width: 100%;
   }
@@ -6284,7 +6285,7 @@ body.partnership-drawer-open {
     background: transparent;
   }
 
-  .partnership-reseller-programs>h3 {
+  .partnership-reseller-programs > h3 {
     font-size: clamp(30px, 9vw, 36px);
   }
 
@@ -6354,14 +6355,14 @@ body.partnership-drawer-open {
   }
 
   .partnership-detail__heading h2,
-  .partnership-detail__section>h2 {
+  .partnership-detail__section > h2 {
     max-width: 300px;
     font-size: 30px;
     line-height: 1.15;
   }
 
   .partnership-detail__heading p,
-  .partnership-detail__section>p,
+  .partnership-detail__section > p,
   .partnership-detail article p {
     line-height: 1.55;
   }
@@ -6512,13 +6513,13 @@ body.partnership-drawer-open {
     border-radius: 14px;
   }
 
-  .about-who__track>.about-who__slide:nth-child(5n + 1),
-  .about-who__track>.about-who__slide:nth-child(5n + 5) {
+  .about-who__track > .about-who__slide:nth-child(5n + 1),
+  .about-who__track > .about-who__slide:nth-child(5n + 5) {
     transform: translateY(24px);
   }
 
-  .about-who__track>.about-who__slide:nth-child(5n + 2),
-  .about-who__track>.about-who__slide:nth-child(5n + 4) {
+  .about-who__track > .about-who__slide:nth-child(5n + 2),
+  .about-who__track > .about-who__slide:nth-child(5n + 4) {
     transform: translateY(12px);
   }
 
@@ -6710,7 +6711,7 @@ body.partnership-drawer-open {
     font-size: 30px;
   }
 
-  .contact-form-panel__content>p {
+  .contact-form-panel__content > p {
     margin: 16px 0 30px;
   }
 
