@@ -1,0 +1,269 @@
+/* Shared compact footer across English, Chinese and compatibility pages. */
+.site-footer.compact-footer {
+    display: block;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: #a62025;
+    color: #fff;
+    font-family: Poppins, Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.5;
+    opacity: 1;
+    transform: none;
+}
+
+.compact-footer *,
+.compact-footer *::before,
+.compact-footer *::after {
+    box-sizing: border-box;
+}
+
+.compact-footer .cf-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 32px 24px;
+}
+
+.compact-footer .cf-main {
+    display: grid;
+    grid-template-columns: 1fr .95fr 1.25fr;
+    gap: 40px;
+}
+
+.compact-footer h2,
+.compact-footer h3,
+.compact-footer p,
+.compact-footer dl,
+.compact-footer dd {
+    margin: 0;
+}
+
+.compact-footer h2 {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #fff;
+    letter-spacing: 0;
+}
+
+.compact-footer h3 {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin-bottom: 10px;
+    color: #ffbf00;
+}
+
+.compact-footer a {
+    color: inherit;
+    text-decoration: none;
+    pointer-events: auto;
+}
+
+.compact-footer a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.compact-footer a:focus-visible {
+    outline: 2px solid #ffbf00;
+    outline-offset: 4px;
+    border-radius: 3px;
+}
+
+.compact-footer .cf-logo {
+    display: block;
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 18px;
+}
+
+.compact-footer .cf-registration,
+.compact-footer .cf-subsidiary {
+    font-size: 12px;
+    margin-top: 3px;
+    color: #fff;
+}
+
+.compact-footer .cf-socials {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.compact-footer .cf-socials a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    transition: background 160ms ease, transform 160ms ease;
+}
+
+.compact-footer .cf-socials a:hover {
+    background: rgba(255, 255, 255, .12);
+    transform: translateY(-2px);
+}
+
+.compact-footer .cf-socials a:active {
+    transform: scale(.96);
+}
+
+.compact-footer .cf-socials img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.compact-footer .cf-contact dl {
+    display: grid;
+    gap: 10px;
+}
+
+.compact-footer .cf-contact dt {
+    font-size: 12px;
+    color: #fff;
+}
+
+.compact-footer .cf-contact dd {
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.compact-footer .cf-contact dd a {
+    display: inline-block;
+    padding: 3px 0;
+}
+
+.compact-footer .cf-offices {
+    display: grid;
+    align-content: start;
+    gap: 18px;
+}
+
+.compact-footer .cf-offices h3 {
+    margin-bottom: 5px;
+}
+
+.compact-footer .cf-offices p {
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.compact-footer .cf-map {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 32px;
+    font-size: 13px;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.compact-footer .cf-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, .24);
+}
+
+.compact-footer .cf-legal {
+    font-size: 12px;
+}
+
+.compact-footer .cf-legal nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 20px;
+    margin-top: 4px;
+}
+
+.compact-footer .cf-legal nav a {
+    padding: 5px 0;
+}
+
+.compact-footer .cf-awards {
+    display: block;
+    width: 330px;
+    max-width: 40%;
+    height: auto;
+}
+
+@media (max-width: 1023px) {
+    .compact-footer .cf-inner {
+        padding: 32px 24px 20px;
+    }
+
+    .compact-footer .cf-main {
+        grid-template-columns: 1fr 1fr;
+        gap: 28px;
+    }
+
+    .compact-footer .cf-offices {
+        grid-column: 1 / -1;
+        grid-template-columns: 1fr 1fr;
+        gap: 28px;
+    }
+}
+
+@media (max-width: 639px) {
+    .compact-footer .cf-inner {
+        padding: 28px 24px 88px;
+    }
+
+    .compact-footer .cf-main {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .compact-footer .cf-logo {
+        width: 160px;
+        margin-bottom: 12px;
+    }
+
+    .compact-footer .cf-socials {
+        margin-top: 6px;
+    }
+
+    .compact-footer .cf-contact dl {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px 16px;
+    }
+
+    .compact-footer .cf-contact dl>div:last-child {
+        grid-column: 1 / -1;
+    }
+
+    .compact-footer .cf-offices {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .compact-footer .cf-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        margin-top: 20px;
+        padding-top: 16px;
+    }
+
+    .compact-footer .cf-awards {
+        width: 330px;
+        max-width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .compact-footer .cf-socials a {
+        transition: none;
+    }
+}
