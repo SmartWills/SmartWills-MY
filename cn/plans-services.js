@@ -42,7 +42,7 @@
       intro: "选择适合夫妻、长期灵活规划或更全面遗产规划需求的组合遗嘱方案。",
       note: "选择最符合您需求的方案，或联系 SmartWills 团队获取个性化建议。",
       names: ["Couple Wills", "Lifetime Unlimited Wills", "SmartWills Pro (Comprehensive Plan)"],
-      prices: ["RM 1380", "RM 2,500", "RM 1,480"],
+      prices: ["RM 1380", "RM 2,500", "RM 1,380"],
       summaries: ["遗产规划为两个个体提供完整的遗嘱解决方案,使家庭规划更加清晰,更有组织。", "提供两种资产规划方式，让您更灵活地保护、安排与分配资产。", "遗产规划解决方案,结合遗嘱和遗嘱信托,为更全面的家庭和资产保护。"],
       best: ["适合希望一起准备两份遗嘱，并可选择 Basic、Advanced、Basic Plus 或 Advanced Plus 遗嘱方案的夫妻。", "适合希望在个人情况发生变化时，可灵活修改遗嘱的人士。", "适合需要更全面遗嘱规划、遗嘱信托安排及 SmartPlanner 专业指导的人士。"],
       buttonLabels: ["立即购买", "立即购买", "立即购买"],
