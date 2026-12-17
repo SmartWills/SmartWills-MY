@@ -64,7 +64,7 @@
         ? "选择最符合您需求的方案，或联系 SmartWills 团队获取个性化建议。"
         : "Select the package that fits your needs, or speak with the SmartWills team for personalised guidance.",
       names: ["Couple Wills", "Lifetime Unlimited Wills", "SmartWills Pro"],
-      prices: ["RM 1380", "RM 2,500", "RM 1,480"],
+      prices: ["RM 1,380", "RM 2,500", "RM 1,480"],
       summaries: isChinesePage
         ? ["遗产规划为两个个体提供完整的遗嘱解决方案,使家庭规划更加清晰,更有组织。", "通过遗嘱与遗嘱信托，为家庭与资产提供更全面的保障", "遗产规划解决方案,结合遗嘱和遗嘱信托,为更全面的家庭和资产保护。"]
         : ["A complete Will solution for two individuals, making family estate planning clearer and more organised.", "Flexible Will planning for two asset options, offering greater flexibility in protecting and arranging your assets.", "A complete estate planning solution combining a Will and testamentary trust for more comprehensive family and asset protection."],
